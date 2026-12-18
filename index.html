@@ -86,6 +86,48 @@
 .article-preview a:hover {
   background: #344638;
 }
+
+.article-preview {
+  max-width: 850px;
+  margin: 35px auto 0;
+  padding: 28px;
+  background: #fffefa;
+  border: 1px solid #e9e2d5;
+  border-left: 4px solid #788b78;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(52, 72, 61, 0.07);
+}
+
+.article-cover {
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 22px;
+}
+
+.article-category {
+  color: #788b78;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.article-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 13px 27px;
+  background: #788b78;
+  color: white !important;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.article-button:hover {
+  background: #344638;
+}
  
 
 
@@ -314,7 +356,7 @@ footer {
 <section class="intro" id="approfondimenti">
 
  
-<section class="intro" id="approfondimenti">
+
 
   <h2>Conoscere per comprendere</h2>
 
@@ -326,9 +368,11 @@ footer {
   <div class="article-preview">
 
     <img
-      src="./Screenshot 2026-12-18 083807.png"
+  class="article-cover"
+  src="./Screenshot%202026-12-18%20083807.png"
+      
       alt="Immagine dedicata agli approfondimenti di Rinascimente"
-      style="width:100%; max-height:320px; object-fit:cover; border-radius:12px; display:block; margin-bottom:24px;"
+      
     >
 
     <p style="font-size:12px; letter-spacing:2px; color:#788b78;">
@@ -344,9 +388,9 @@ footer {
       di riconnettersi con il proprio Sé.
     </p>
 
-    <a href="articolo-narcisismo.html">
-      Leggi l'articolo →
-    </a>
+   <a class="article-button" href="articolo-narcisismo.html">
+  Leggi l'articolo →
+</a>
 
   </div>
 
