@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Articoli e riflessioni di psicologia, emozioni, corpo e relazioni.">
+  <title>Approfondimenti | Rinascimente</title>
+
+  <style>
+    :root {
+      --sage: #788b78;
+      --dark: #344638;
+      --cream: #f5f2e9;
+      --beige: #e9e2d5;
+      --white: #fffefa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--dark);
+      background: var(--white);
+      font-family: Georgia, serif;
+      line-height: 1.75;
+    }
+
+    header {
+      padding: 22px 8%;
+      background: var(--cream);
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 65px 10%;
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 5vw, 48px);
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: auto;
+      font-size: 19px;
+    }
+
+    .articles {
+      max-width: 950px;
+      margin: 55px auto;
+      padding: 0 25px;
+    }
+
+    .article-card {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 30px;
+      padding: 25px;
+      margin-bottom: 30px;
+      background: var(--white);
+      border: 1px solid var(--beige);
+      border-left: 4px solid var(--sage);
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(52, 72, 61, 0.06);
+    }
+
+    .article-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .category {
+      color: var(--sage);
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .article-card h2 {
+      font-size: 25px;
+      font-weight: normal;
+      line-height: 1.35;
+    }
+
+    .article-card p {
+      color: #555b53;
+    }
+
+    .article-card a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 22px;
+      background: var(--sage);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-family: Arial, sans-serif;
+    }
+
+    .article-card a:hover {
+      background: var(--dark);
+    }
+
+    .back {
+      text-align: center;
+      margin: 45px 0 65px;
+    }
+
+    .back a {
+      color: var(--dark);
+      text-decoration: none;
+      border-bottom: 1px solid var(--sage);
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      background: var(--dark);
+      color: white;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .article-card {
+        grid-template-columns: 1fr;
+      }
+
+      .article-card img {
+        height: 230px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Rinascimente</div>
+</header>
+
+<section class="hero">
+  <h1>Conoscere per comprendere</h1>
+  <p>
+    Uno spazio dedicato ad articoli, riflessioni e approfondimenti
+    sul rapporto tra mente, emozioni, corpo e relazioni.
+  </p>
+</section>
+
+<main class="articles">
+
+  <article class="article-card">
+
+    <img
+      src="./Screenshot%202026-12-18%20083807.png"
+      alt="Immagine dedicata all'articolo sul rapporto tra corpo e identità"
+    >
+
+    <div>
+      <p class="category">PSICOLOGIA · IDENTITÀ · CONSAPEVOLEZZA</p>
+
+      <h2>
+        Quando il corpo racconta ciò che la mente non riesce a esprimere
+      </h2>
+
+      <p>
+        Negazione emotiva, costruzione dell'identità e bisogno
+        di riconnettersi con il proprio Sé.
+      </p>
+
+      <a href="articolo-narcisismo.html">Leggi l'articolo →</a>
+    </div>
+
+  </article>
+
+  <div class="back">
+    <a href="index.html">← Torna alla homepage di Rinascimente</a>
+  </div>
+
+</main>
+
+<footer>
+  Rinascimente · Dott. Lorenzo Bozza · Psicologo clinico
+</footer>
+
+</body>
+</html>
